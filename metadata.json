@@ -1,0 +1,5 @@
+{
+  "name": "TSV to Rich Formatter",
+  "description": "A tool to convert TSV data (via paste or upload) into a formatted HTML layout, preserving hyperlinks from spreadsheet pastes.",
+  "requestFramePermissions": []
+}
